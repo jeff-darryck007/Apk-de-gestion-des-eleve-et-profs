@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Pour éviter le défilement */
+    /* background-color: whitesmoke; */
+}
+
+.background {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* background-color: rgb(255, 0, 191); */
+    background-image: url("id.avif"); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0;
+}
+.lelouch {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* background-color: rgb(255, 0, 191); */
+    background-image: url("./pt.jpg"); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0;
+}
+
+.overlay {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Ajustez l'opacité ici */
+    z-index: 1; /* Au-dessus de l'image d'arrière-plan */
+}
+
+.login-container {
+    position: relative; /* Assure que le contenu est au-dessus de l'overlay */
+    z-index: 2; /* Au-dessus de l'overlay sombre */
+    /* Ajoutez d'autres styles pour le conteneur de connexion ici */
+    /* Exemple : padding, margin, background-color, etc. */
+}
+.card {
+
+    border-radius: 20px;
+}
+/* body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: blue;
+} */
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

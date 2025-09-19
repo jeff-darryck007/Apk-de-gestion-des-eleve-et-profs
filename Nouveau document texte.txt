@@ -1,0 +1,6 @@
+ <select id="id_salle" name="niveau">
+       <?php foreach($niveau as $yo){?>
+       <option value="<?= $yo['id_salle']?>"><?= htmlspecialchars($yo['niveau'])?></option>
+       <?php } ?>
+           
+ </select>

@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Pour éviter le défilement */
+}
+
+.background {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+   background-image: url("la-liste-noire-des-92-medicaments-declares-dangere-.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0; /* Derrière tout le contenu */
+}
+.backgrounds {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("portrait-of-african-american-man-positive-pharmacien-dans-la-pharmacie-moderne-prbn88.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0; /* Derrière tout le contenu */
+}
+
+.overlay {
+    position: fixed; /* Reste en place lors du défilement */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Ajustez l'opacité ici */
+    z-index: 1; /* Au-dessus de l'image d'arrière-plan */
+}
+
+.card {
+
+    border-radius: 20px;
+}
